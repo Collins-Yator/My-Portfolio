@@ -1,0 +1,8 @@
+{
+  "name": "Collins Yator Portfolio",
+  "description": "Developer portfolio for Collins Yator, an Android & Backend Engineer specializing in Kotlin, Jetpack Compose, Spring Boot & Cloud Architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

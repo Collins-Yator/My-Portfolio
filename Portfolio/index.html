@@ -3,286 +3,584 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Developers Portfolio</title>
-    <link rel="stylesheet" href="style.css">  
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">  
-
+    <title>Collins Yator | Android & Backend Engineer</title>
+    <!-- Modern typography and FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <a href="#" class="logo">Collins Yator</a>
+    <!-- Sticky Navigation Bar -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo-group" id="logo-link">
+                <img src="images/dp.jpg" alt="Collins Yator" class="logo-avatar" onerror="this.onerror=null; this.src='images/dp.png';" referrerpolicy="no-referrer">
+                <span class="logo-text">Collins Yator</span>
+                <span class="logo-tag">Engineer</span>
+            </a>
 
-        <i class="fa-solid fa-bars" class="menu-icon"></i>
+            <nav class="navbar" id="navbar">
+                <a href="#home" class="active">Home</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#skills">Tech Stack</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        
+            <div class="nav-actions">
+                <a href="#contact" class="btn-header" id="header-contact-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>Get in Touch</span>
+                </a>
+            </div>
 
-        <nav>
-            <a href="#home" class="active">Home</a>
-            <a href="#services">Services</a>
-            <a href="#skills">Skills</a>
-            <a href="#education">Education</a>
-            <a href="#experience">Experience</a> 
-            <a href="#contact">Contact</a>
-        </nav>
+            <i class="fa-solid fa-bars" id="menu-icon" aria-label="Toggle Menu"></i>
+        </div>
     </header>
 
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="status-badge" id="status-badge">
+                    <span class="pulse-dot"></span>
+                    <span>Available for Android & Backend Roles</span>
+                </div>
 
-    <section class="home" id="home">
-        <div class="home-img">
-            <img src="images/Photo.png" alt="">
-        </div>
+                <h1 class="hero-title" id="hero-heading">
+                    Engineering Modern <span>Android</span> & Scalable <span>Backend</span> Systems.
+                </h1>
 
-        <div class="home-content">
-            <h1>Hi, It's Collins Yator</h1>
-            <h3>I'm a Software Developer</h3>
+                <h2 class="hero-subtitle" id="hero-focus">
+                    Android & Backend Engineer specializing in Kotlin, Jetpack Compose, Spring Boot & Cloud Architecture
+                </h2>
 
-            <p>I'm a passionate Software Engineer with experience in creating dynamic and responsive websites,mobile apps and Security systems. 
-                I specialize in building scalable UI/UX interfaces.
-            </p>
+                <p class="hero-bio" id="hero-bio-text">
+                    I build high-performance, reactive native Android experiences and architect resilient cloud backends. Driven by clean architecture, type-safe APIs, and microsecond-level efficiency from mobile UI to cloud infrastructure.
+                </p>
 
-            <div class="social-icon">
-                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="#"><i class="fa-brands fa-github"></i></a>
-                <a href="https://x.com/Kipchu_"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <div class="hero-cta" id="hero-cta-group">
+                    <a href="#projects" class="btn-primary" id="btn-explore-projects">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>View Projects</span>
+                    </a>
+                    <a href="#contact" class="btn-secondary" id="btn-hero-contact">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contact Me</span>
+                    </a>
+                    <a href="https://github.com/Collins-Yator" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="btn-hero-github">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+
+                <div class="hero-socials" id="hero-social-links">
+                    <span class="hero-socials-label">Connect:</span>
+                    <a href="https://github.com/Collins-Yator" target="_blank" rel="noopener noreferrer" class="social-link" id="social-gh" title="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://x.com/Captain_Kipchu" target="_blank" rel="noopener noreferrer" class="social-link" id="social-x" title="X (Twitter)">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/collins-yator" target="_blank" rel="noopener noreferrer" class="social-link" id="social-li" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:yatorcollins44@gmail.com" class="social-link" id="social-mail" title="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
             </div>
 
-            <a href="#" class="btn">Hire Me</a>
+            <!-- Profile Picture Box -->
+            <div class="hero-image-wrapper">
+                <div class="hero-image-frame" id="profile-frame">
+                    <img src="images/dp.jpg" alt="Collins Yator - Android & Backend Engineer" class="hero-img" id="profile-image" onerror="this.onerror=null; this.src='images/dp.png';" referrerpolicy="no-referrer">
+                    
+                    <!-- Floating Tech Badges -->
+                    <div class="hero-floating-card floating-android" id="badge-android-float">
+                        <div class="floating-icon icon-android">
+                            <i class="fa-brands fa-android"></i>
+                        </div>
+                        <div>
+                            <div>Kotlin & Compose</div>
+                            <small style="color: #64748b; font-weight: 500;">Native Android</small>
+                        </div>
+                    </div>
+
+                    <div class="hero-floating-card floating-backend" id="badge-backend-float">
+                        <div class="floating-icon icon-backend">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <div>
+                            <div>Spring Boot</div>
+                            <small style="color: #64748b; font-weight: 500;">Cloud Architecture</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
+    <!-- Core Engineering Expertise -->
+    <section class="services section-alt" id="expertise">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Core Engineering Domains</span>
+                <h2 class="section-title">What I Specialize In</h2>
+                <p class="section-description">
+                    Focused exclusively on native Android client engineering and high-throughput server architecture.
+                </p>
+            </div>
 
-    <section class="services" id="services">
-        <h2 class="heading">
-            <div class="services-container">
-                <div class="service-box">
-                    <div class="service-info">
-                        <h4>Web Development</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quidem rerum quia possimus 
-                            rem est ipsum inventore! Ullam sequi modi a ut vero error, tenetur architecto quos laudantium,
-                             libero recusandae!
-                        </p>
+            <div class="services-grid">
+                <!-- Android Engineering -->
+                <div class="service-card service-card-android" id="card-android-expertise">
+                    <div class="service-icon-wrap service-icon-android">
+                        <i class="fa-brands fa-android"></i>
                     </div>
+                    <h3 class="service-title">Native Android Development</h3>
+                    <p class="service-desc">
+                        Designing responsive, modern Android applications with declarative UI, reactive data streams, and offline-first durability.
+                    </p>
+                    <ul class="service-features-list">
+                        <li>
+                            <i class="fa-solid fa-circle-check check-android"></i>
+                            <span><strong>Jetpack Compose & Material 3:</strong> Modern declarative component architectures.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check check-android"></i>
+                            <span><strong>Kotlin Coroutines & Flow:</strong> Asynchronous pipelines & state management.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check check-android"></i>
+                            <span><strong>MVVM & Clean Architecture:</strong> Maintainable, testable, and decoupled codebases.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check check-android"></i>
+                            <span><strong>Networking & Caching:</strong> Retrofit, Ktor Client, Room Database, and Koin DI.</span>
+                        </li>
+                    </ul>
                 </div>
 
-                <div class="service-box">
-                    <div class="service-info">
-                        <h4>Mobile App development</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quidem rerum quia possimus 
-                            rem est ipsum inventore! Ullam sequi modi a ut vero error, tenetur architecto quos laudantium,
-                             libero recusandae!
-                        </p>
+                <!-- Backend Engineering -->
+                <div class="service-card service-card-backend" id="card-backend-expertise">
+                    <div class="service-icon-wrap service-icon-backend">
+                        <i class="fa-solid fa-server"></i>
                     </div>
-                </div>
-
-                <div class="service-box">
-                    <div class="service-info">
-                        <h4>Graphic Designer</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quidem rerum quia possimus 
-                            rem est ipsum inventore! Ullam sequi modi a ut vero error, tenetur architecto quos laudantium,
-                             libero recusandae!
-                        </p>
-                    </div>
-                </div>
-
-                <div class="service-box">
-                    <div class="service-info">
-                        <h4>Data Analysis</h4>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quidem rerum quia possimus 
-                            rem est ipsum inventore! Ullam sequi modi a ut vero error, tenetur architecto quos laudantium,
-                             libero recusandae!
-                        </p>
-                    </div>
+                    <h3 class="service-title">Backend & Cloud Architecture</h3>
+                    <p class="service-desc">
+                        Architecting low-latency, scalable REST microservices, database schemas, and automated deployment pipelines.
+                    </p>
+                    <ul class="service-features-list">
+                        <li>
+                            <i class="fa-solid fa-circle-check check-backend"></i>
+                            <span><strong>Spring Boot (Java / Kotlin):</strong> Production-ready enterprise REST APIs and microservices.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check check-backend"></i>
+                            <span><strong>PostgreSQL Database:</strong> Schema design, indexing, migrations, and ACID integrity.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check check-backend"></i>
+                            <span><strong>Redis Caching:</strong> Sub-millisecond data retrieval and session orchestration.</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-check check-backend"></i>
+                            <span><strong>Docker & CI/CD:</strong> Containerized environments with automated GitHub Actions.</span>
+                        </li>
+                    </ul>
                 </div>
             </div>
-        </h2>
+        </div>
     </section>
 
+    <!-- Core Tech Stack & Skills -->
     <section class="skills" id="skills">
-        <h2 class="heading">Skills</h2>
-            <div class="container">
-                <div class="row" id="skillsContaner">
-                    <div class="bar">
-                        <div class="info">
-                            <img src="images/Python.png"/>
-                            <span>Python</span>
-                        </div>
-                    </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Technical Competencies</span>
+                <h2 class="section-title">Core Tech Stack</h2>
+                <p class="section-description">
+                    Industry-proven tools and technologies I use to build production-grade mobile and server systems.
+                </p>
+            </div>
 
-                     <div class="bar">
-                        <div class="info">
-                            <img src="images/React.png"/>
-                            <span>React</span>
-                        </div>
-                    </div>
-
-                     <div class="bar">
-                        <div class="info">
-                            <img src="images/JavaScript.png"/>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-
-                     <div class="bar">
-                        <div class="info">
-                            <img src="images/n8n.png"/>
-                            <span>n8n</span>
-                        </div>
-                    </div>
-
-                     <div class="bar">
-                        <div class="info">
-                            <img src="images/Kotlin.png"/>
+            <div class="skills-container">
+                <!-- Android Stack Card -->
+                <div class="skills-category-card" id="skills-android-card">
+                    <h3 class="skills-category-title">
+                        <i class="fa-brands fa-android" style="color: #10b981;"></i>
+                        <span>Android Ecosystem</span>
+                    </h3>
+                    <div class="skills-grid-inner">
+                        <div class="skill-pill" id="skill-kotlin">
+                            <img src="images/Kotlin.png" alt="Kotlin" onerror="this.style.display='none'">
                             <span>Kotlin</span>
                         </div>
+                        <div class="skill-pill" id="skill-compose">
+                            <i class="fa-solid fa-cubes" style="color: #0284c7;"></i>
+                            <span>Jetpack Compose</span>
+                        </div>
+                        <div class="skill-pill" id="skill-coroutines">
+                            <i class="fa-solid fa-bolt" style="color: #f59e0b;"></i>
+                            <span>Coroutines</span>
+                        </div>
+                        <div class="skill-pill" id="skill-mvvm">
+                            <i class="fa-solid fa-diagram-project" style="color: #6366f1;"></i>
+                            <span>MVVM / Clean</span>
+                        </div>
+                        <div class="skill-pill" id="skill-koin">
+                            <i class="fa-solid fa-puzzle-piece" style="color: #ec4899;"></i>
+                            <span>Koin DI</span>
+                        </div>
+                        <div class="skill-pill" id="skill-ktor">
+                            <i class="fa-solid fa-network-wired" style="color: #8b5cf6;"></i>
+                            <span>Ktor Client</span>
+                        </div>
+                        <div class="skill-pill" id="skill-retrofit">
+                            <i class="fa-solid fa-satellite-dish" style="color: #3b82f6;"></i>
+                            <span>Retrofit</span>
+                        </div>
+                        <div class="skill-pill" id="skill-room">
+                            <i class="fa-solid fa-database" style="color: #10b981;"></i>
+                            <span>Room DB</span>
+                        </div>
                     </div>
+                </div>
 
-                     
-                    <div class="bar">
-                        <div class="info">
-                            <img src="images/Java.png"/>
+                <!-- Backend & Cloud Card -->
+                <div class="skills-category-card" id="skills-backend-card">
+                    <h3 class="skills-category-title">
+                        <i class="fa-solid fa-cloud" style="color: #6366f1;"></i>
+                        <span>Backend & Infrastructure</span>
+                    </h3>
+                    <div class="skills-grid-inner">
+                        <div class="skill-pill" id="skill-springboot">
+                            <img src="images/SpringBoot.png" alt="Spring Boot" onerror="this.style.display='none'">
+                            <span>Spring Boot</span>
+                        </div>
+                        <div class="skill-pill" id="skill-java">
+                            <img src="images/Java.png" alt="Java" onerror="this.style.display='none'">
                             <span>Java</span>
                         </div>
+                        <div class="skill-pill" id="skill-postgres">
+                            <i class="fa-solid fa-database" style="color: #336791;"></i>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="skill-pill" id="skill-docker">
+                            <i class="fa-brands fa-docker" style="color: #0284c7;"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="skill-pill" id="skill-redis">
+                            <i class="fa-solid fa-memory" style="color: #dc2626;"></i>
+                            <span>Redis</span>
+                        </div>
+                        <div class="skill-pill" id="skill-rest">
+                            <i class="fa-solid fa-code" style="color: #059669;"></i>
+                            <span>REST APIs</span>
+                        </div>
+                        <div class="skill-pill" id="skill-cicd">
+                            <i class="fa-solid fa-arrows-rotate" style="color: #7c3aed;"></i>
+                            <span>CI/CD</span>
+                        </div>
+                        <div class="skill-pill" id="skill-git">
+                            <i class="fa-brands fa-git-alt" style="color: #ea580c;"></i>
+                            <span>Git / GitHub</span>
+                        </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <!-- Featured Android Projects -->
+    <section class="projects section-alt" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">GitHub Showcase</span>
+                <h2 class="section-title">Featured Android Apps</h2>
+                <p class="section-description">
+                    Real-world native Android applications engineered with modern Jetpack Compose, Kotlin Coroutines, and clean architectural patterns.
+                </p>
+            </div>
 
-                    <div class="bar">
-                        <div class="info">
-                            <img src="images/SpringBoot.png"/>
-                            <span>SpringBoot</span>
+            <div class="projects-grid">
+                <!-- Project 1: Android App -->
+                <div class="project-card" id="project-app-one">
+                    <div class="project-header-bar">
+                        <span class="project-type-tag tag-android">Native Android App</span>
+                        <div class="project-links-top">
+                            <a href="https://github.com/Collins-Yator" target="_blank" rel="noopener noreferrer" class="icon-btn" title="View Source on GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
                         </div>
                     </div>
 
+                    <div class="project-body">
+                        <h3 class="project-title">Modern Android Mobile App</h3>
+                        <p class="project-desc">
+                            A fully reactive native Android application built using declarative UI, structured concurrency, and offline-first local persistence.
+                        </p>
 
+                        <div class="project-highlights">
+                            <h5>Key Highlights & Architecture</h5>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> 100% Jetpack Compose with Material Design 3</li>
+                                <li><i class="fa-solid fa-check"></i> MVVM Clean Architecture with Unidirectional Data Flow</li>
+                                <li><i class="fa-solid fa-check"></i> Dependency Injection managed via Koin</li>
+                                <li><i class="fa-solid fa-check"></i> Kotlin Coroutines and StateFlow for reactive updates</li>
+                            </ul>
+                        </div>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">Kotlin</span>
+                            <span class="tech-tag">Jetpack Compose</span>
+                            <span class="tech-tag">Coroutines</span>
+                            <span class="tech-tag">Koin</span>
+                            <span class="tech-tag">Retrofit</span>
+                            <span class="tech-tag">Room DB</span>
+                            <span class="tech-tag">MVVM</span>
+                        </div>
+
+                        <div class="project-footer-actions">
+                            <a href="https://github.com/Collins-Yator" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">
+                                <i class="fa-brands fa-github"></i>
+                                <span>View on GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Android + Cloud Architecture App -->
+                <div class="project-card" id="project-app-two">
+                    <div class="project-header-bar">
+                        <span class="project-type-tag tag-fullstack">Android & Backend API</span>
+                        <div class="project-links-top">
+                            <a href="https://github.com/Collins-Yator" target="_blank" rel="noopener noreferrer" class="icon-btn" title="View Source on GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="project-body">
+                        <h3 class="project-title">Cloud-Connected Android System</h3>
+                        <p class="project-desc">
+                            An end-to-end mobile and cloud ecosystem featuring a modern Android client communicating with a resilient Spring Boot backend service.
+                        </p>
+
+                        <div class="project-highlights">
+                            <h5>Key Highlights & Architecture</h5>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Enterprise REST API endpoints using Spring Boot</li>
+                                <li><i class="fa-solid fa-check"></i> PostgreSQL persistence with Docker containerization</li>
+                                <li><i class="fa-solid fa-check"></i> Ktor networking client with type-safe serializers</li>
+                                <li><i class="fa-solid fa-check"></i> Continuous integration via automated GitHub Actions</li>
+                            </ul>
+                        </div>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">Kotlin</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Redis</span>
+                            <span class="tech-tag">Ktor</span>
+                            <span class="tech-tag">CI/CD</span>
+                        </div>
+
+                        <div class="project-footer-actions">
+                            <a href="https://github.com/Collins-Yator" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">
+                                <i class="fa-brands fa-github"></i>
+                                <span>View on GitHub</span>
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </div>
+        </div>
     </section>
 
+    <!-- Education Section -->
     <section class="education" id="education">
-        <h2 class="heading">Education</h2>
-        <div class="timeline">
-            <div class="container-right">
-                <div class="content">
-                    <div class="tag">
-                        <h2>University</h2>
-                    </div>
-                    <div class="decs">
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur animi quo soluta et, 
-                            sit delectus rerum velit deserunt porro hic. Dolorem aliquid praesentium neque, possimus 
-                            quam voluptate laudantium dicta iste.
-                        </p>
-                    </div>
-                </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Academic Background</span>
+                <h2 class="section-title">Education</h2>
+                <p class="section-description">
+                    Foundational engineering education driving practical software and systems architecture.
+                </p>
             </div>
 
-            <div class="container-left">
-                <div class="content">
-                    <div class="tag">
-                        <h2>High School</h2>
+            <div class="education-wrapper">
+                <div class="education-card" id="edu-dekut-card">
+                    <div class="edu-icon-box">
+                        <i class="fa-solid fa-graduation-cap"></i>
                     </div>
-                    <div class="decs">
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur animi quo soluta et, 
-                            sit delectus rerum velit deserunt porro hic. Dolorem aliquid praesentium neque, possimus 
-                            quam voluptate laudantium dicta iste.
-                        </p>
-                    </div>
-                </div>
-            </div>
 
-            <div class="container-right">
-                <div class="content">
-                    <div class="tag">
-                        <h2>Internships</h2>
-                    </div>
-                    <div class="decs">
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur animi quo soluta et, 
-                            sit delectus rerum velit deserunt porro hic. Dolorem aliquid praesentium neque, possimus 
-                            quam voluptate laudantium dicta iste.
-                        </p>
-                    </div>
-                </div>
-            </div>
+                    <div class="edu-content-area">
+                        <div class="edu-header">
+                            <div>
+                                <h3 class="edu-title">Telecommunications and Information Engineering</h3>
+                                <div class="edu-institution">Dedan Kimathi University of Technology (DeKUT)</div>
+                            </div>
+                            <span class="edu-badge" id="edu-year-badge">
+                                <i class="fa-solid fa-calendar"></i>
+                                <span>4th Year Undergraduate</span>
+                            </span>
+                        </div>
 
-            <div class="container-left">
-                <div class="content">
-                    <div class="tag">
-                        <h2>Job1</h2>
-                    </div>
-                    <div class="decs">
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur animi quo soluta et, 
-                            sit delectus rerum velit deserunt porro hic. Dolorem aliquid praesentium neque, possimus 
-                            quam voluptate laudantium dicta iste.
+                        <p class="edu-details">
+                            Pursuing advanced degree studies with specialized focus on Mobile Computing, Distributed Systems Architecture, Relational & Distributed Databases, and Cloud Application Frameworks.
                         </p>
-                    </div>
-                </div>
-            </div>
 
-            <div class="container-right">
-                <div class="content">
-                    <div class="tag">
-                        <h2>Job2</h2>
-                    </div>
-                    <div class="decs">
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur animi quo soluta et, 
-                            sit delectus rerum velit deserunt porro hic. Dolorem aliquid praesentium neque, possimus 
-                            quam voluptate laudantium dicta iste.
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container-left">
-                <div class="content">
-                    <div class="tag">
-                        <h2>Job3</h2>
-                    </div>
-                    <div class="decs">
-                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequuntur animi quo soluta et, 
-                            sit delectus rerum velit deserunt porro hic. Dolorem aliquid praesentium neque, possimus 
-                            quam voluptate laudantium dicta iste.
-                        </p>
+                        <div class="edu-bullets">
+                            <div class="edu-bullet-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <span>Software Design Patterns & Architecture</span>
+                            </div>
+                            <div class="edu-bullet-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <span>Android Application Development</span>
+                            </div>
+                            <div class="edu-bullet-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <span>Distributed Systems & Cloud Computing</span>
+                            </div>
+                            <div class="edu-bullet-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <span>Data Structures & Algorithmic Design</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="contact" id="contact">
-        <h2 class="heading">Contact<span>Me</span></h2>
-        <div class="input-box">
-            <input type="text" name="name" placeholder="Name" required>
-            <input type="email" placeholder="Email" required>
-            <input type="number" placeholder="Phone number" required>
-            <input type="text" placeholder="Subject"   >
-        </div>
-
-        <textarea name=""  id="" cols="30" rows="10" placeholder="Your Message"></textarea>
-        <input type="submit" value="Send Message" class="btn">
-    </section>
-
-    <footer id="footer">
-
-            <div class="social">
-                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="#"><i class="fa-brands fa-github"></i></a>
-                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <!-- Contact Section -->
+    <section class="contact section-alt" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-eyebrow">Let's Collaborate</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">
+                    Have an Android application, backend architecture project, or engineering opportunity? Let's connect.
+                </p>
             </div>
 
-            <ul class="list">
-                <li><a href="#">FAQ</a></li>
-                <li><a href="#">Service</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Contact</a></li>
-                <li><a href="#">Privacy Policies</a></li>
-            </ul>
+            <div class="contact-grid">
+                <!-- Contact Direct Info -->
+                <div class="contact-info-panel" id="contact-info-block">
+                    <a href="mailto:yatorcollins44@gmail.com" class="contact-card" id="contact-card-email">
+                        <div class="contact-icon-wrap">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">Email Address</div>
+                            <div class="contact-value">yatorcollins44@gmail.com</div>
+                        </div>
+                    </a>
 
-            <p class="copyright">
-                @ Collins Yator | All Right Reserved 2025
+                    <a href="https://github.com/Collins-Yator" target="_blank" rel="noopener noreferrer" class="contact-card" id="contact-card-gh">
+                        <div class="contact-icon-wrap">
+                            <i class="fa-brands fa-github"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">GitHub Profile</div>
+                            <div class="contact-value">github.com/Collins-Yator</div>
+                        </div>
+                    </a>
+
+                    <a href="https://x.com/Kipchu_" target="_blank" rel="noopener noreferrer" class="contact-card" id="contact-card-x">
+                        <div class="contact-icon-wrap">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">X / Twitter</div>
+                            <div class="contact-value">@Captain_Kipchu</div>
+                        </div>
+                    </a>
+
+                    <div class="contact-card" id="contact-card-location">
+                        <div class="contact-icon-wrap">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <div class="contact-label">Location</div>
+                            <div class="contact-value">Kenya (Available for Remote & Onsite)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Message Form -->
+                <div class="contact-form-card" id="contact-form-block">
+                    <h3 class="form-title">Send a Direct Message</h3>
+                    
+                    <div id="form-feedback" class="form-alert form-alert-success">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Thank you! Your message has been prepared. Opening your email client...</span>
+                    </div>
+
+                    <form id="contactForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="contact-name">Your Name</label>
+                                <input type="text" id="contact-name" class="form-control" placeholder="Jane Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Your Email</label>
+                                <input type="email" id="contact-email" class="form-control" placeholder="jane@example.com" required>
+                            </div>
+                            <div class="form-group form-group-full">
+                                <label for="contact-subject">Subject</label>
+                                <input type="text" id="contact-subject" class="form-control" placeholder="Android / Backend Engineering Opportunity" required>
+                            </div>
+                            <div class="form-group form-group-full">
+                                <label for="contact-message">Message</label>
+                                <textarea id="contact-message" class="form-control" placeholder="Hi Collins, I'd like to discuss a project..." required></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="btn-submit-contact">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container footer-inner">
+            <div class="logo-group">
+                <span class="logo-text">Collins Yator</span>
+                <span class="logo-tag">Android & Backend</span>
+            </div>
+
+            <div class="footer-socials">
+                <a href="https://github.com/Collins-Yator" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://x.com/Captain_Kipchu" target="_blank" rel="noopener noreferrer" class="social-link" title="X (Twitter)">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="https://linkedin.com/in/collins-yator" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="mailto:yatorcollins44@gmail.com" class="social-link" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+
+            <p class="footer-copyright">
+                &copy; <span id="current-year">2026</span> Collins Yator. All rights reserved.
             </p>
-
+        </div>
     </footer>
-    <p class="cheki">Hello can you see this text</p>
 
+    <!-- Interactive Scripts -->
     <script src="script.js"></script>
-    
 </body>
 </html>
